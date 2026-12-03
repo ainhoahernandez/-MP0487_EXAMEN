@@ -1,7 +1,7 @@
 import 'package:cafe_manager/src/internal.dart';
 import 'package:cafe_manager/src/constants.dart';
 import 'package:test/test.dart';
-
+//primer commit
 void main() {
   group('Cafe Shop Domain Models', () {
     test('Menu Item (Product) should be created with correct properties', () {
